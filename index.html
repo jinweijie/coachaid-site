@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoachAid — Support & FAQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0b0f19;
+            --bg-secondary: #161b26;
+            --accent: #007aff;
+            --accent-hover: #0056b3;
+            --text-primary: #ffffff;
+            --text-secondary: #94a3b8;
+            --border: #2e3748;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 2rem;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #60a5fa, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .contact-box {
+            background: rgba(0, 122, 255, 0.1);
+            border: 1px solid rgba(0, 122, 255, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 0.75rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #f8fafc;
+        }
+
+        .faq-answer {
+            color: var(--text-secondary);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">CoachAid</div>
+            <h1>Support & FAQ</h1>
+            <p class="subtitle">Premium on-device video analysis tool for coaches and athletes</p>
+        </header>
+
+        <div class="contact-box">
+            <h3>Need assistance?</h3>
+            <p>If you have any questions, feedback, or bug reports, please email us directly.</p>
+            <a href="mailto:support@jinweijie.com" class="btn">Email Support</a>
+        </div>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">1. Where are my videos stored?</div>
+                <div class="faq-answer">All videos imported or recorded within CoachAid are stored locally on your device in the app's secure sandbox directory. CoachAid does not upload your videos to any external servers, ensuring complete privacy.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">2. How do I import video?</div>
+                <div class="faq-answer">Tap the <strong>+</strong> button in the top right corner of the <strong>Library</strong> tab. Select <strong>Import Video</strong> to pick a clip from your iOS Photo Library, or <strong>Record Video</strong> to capture new footage using the device camera.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">3. How do I compare two clips side by side?</div>
+                <div class="faq-answer">Open any video or clip from your library, tap the <strong>Compare</strong> button, and select a second clip from the list to load it side by side. Use the playback controls to scrub or play both videos simultaneously.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">4. How can I export my annotations?</div>
+                <div class="faq-answer">When analyzing a video, tap the Share/Save icon in the top right. Select <strong>Save Image</strong> to export an annotated screenshot to your Photos app, or <strong>Export Video</strong> to combine the clip and drawings into a composite video to share.</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Weijie Jin. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+</body>
+</html>
